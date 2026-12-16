@@ -32,7 +32,7 @@ export const portfolio = {
   description: 'Personal portfolio showcasing {nickname}\'s projects, skills and experience.',
   heading: 'Portfolio',
   about: {
-    heading: 'Minecraft Developer',
+    heading: 'Minecraft Developer & Technical Advisor',
     text:
       'I have around 6 years of experience developing Minecraft software ' + 
       'with a focus on plugins, performace and packet-level systems.',
@@ -40,7 +40,8 @@ export const portfolio = {
   stackHeading: 'Tech stack',
   stack: [
     { title: 'Languages', items: ['Java', 'Kotlin', 'SQL'] },
-    { title: 'Minecraft', items: ['Paper', 'Folia', 'Velocity', 'BungeeCord'] },
+    { title: 'Server Platforms', items: ['Paper', 'Folia', 'Velocity', 'BungeeCord'] },
+    { title: 'Modding Platforms', items: ['Forge', 'Fablic'] },
     { title: 'Networking and packets', items: ['ProtocolLib', 'PacketEvents', 'NMS', 'Netty'] },
     { title: 'Data and infrastructure', items: ['Redis', 'MySQL', 'SQLite', 'H2', 'MongoDB', 'Docker'] },
     { title: 'Tools', items: ['Git', 'Maven', 'Gradle', 'Linux', 'IntelliJ IDEA'] },
